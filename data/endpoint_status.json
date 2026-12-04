@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T21:22:28Z",
+ "checked_at": "2026-12-04T10:57:01Z",
  "rows": [
   {
    "id": "DFII5",
@@ -10,7 +10,7 @@
    "n": 6240,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:44Z",
+   "checked_at": "2026-12-04T10:56:28Z",
    "fresh": true
   },
   {
@@ -18,11 +18,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-01",
-   "n": 6239,
+   "last_date": "2026-12-02",
+   "n": 6240,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:44Z",
+   "checked_at": "2026-12-04T10:56:28Z",
    "fresh": true
   },
   {
@@ -30,11 +30,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII30",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-01",
-   "n": 4377,
+   "last_date": "2026-12-02",
+   "n": 4378,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:44Z",
+   "checked_at": "2026-12-04T10:56:29Z",
    "fresh": true
   },
   {
@@ -46,7 +46,7 @@
    "n": 13177,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:45Z",
+   "checked_at": "2026-12-04T10:56:29Z",
    "fresh": true
   },
   {
@@ -54,11 +54,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-01",
-   "n": 16936,
+   "last_date": "2026-12-02",
+   "n": 16937,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:45Z",
+   "checked_at": "2026-12-04T10:56:29Z",
    "fresh": true
   },
   {
@@ -70,7 +70,7 @@
    "n": 12992,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:45Z",
+   "checked_at": "2026-12-04T10:56:29Z",
    "fresh": true
   },
   {
@@ -78,11 +78,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-02",
-   "n": 6240,
+   "last_date": "2026-12-03",
+   "n": 6241,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:45Z",
+   "checked_at": "2026-12-04T10:56:29Z",
    "fresh": true
   },
   {
@@ -90,11 +90,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIFR",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-02",
-   "n": 6240,
+   "last_date": "2026-12-03",
+   "n": 6241,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:46Z",
+   "checked_at": "2026-12-04T10:56:29Z",
    "fresh": true
   },
   {
@@ -106,7 +106,7 @@
    "n": 6893,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:46Z",
+   "checked_at": "2026-12-04T10:56:29Z",
    "fresh": true
   },
   {
@@ -114,11 +114,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-03",
-   "n": 1954,
+   "last_date": "2026-12-04",
+   "n": 1955,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:46Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": true
   },
   {
@@ -130,7 +130,7 @@
    "n": 2262,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:46Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": true
   },
   {
@@ -142,7 +142,7 @@
    "n": 6215,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:47Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": true
   },
   {
@@ -154,7 +154,7 @@
    "n": 5455,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:47Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": false
   },
   {
@@ -166,7 +166,7 @@
    "n": 794,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:47Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": true
   },
   {
@@ -178,7 +178,7 @@
    "n": 7276,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:47Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": false
   },
   {
@@ -190,7 +190,7 @@
    "n": 14581,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:48Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": false
   },
   {
@@ -202,7 +202,7 @@
    "n": 11972,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:48Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": false
   },
   {
@@ -210,11 +210,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
    "status": "live",
    "cadence": "weekly",
-   "last_date": "2026-11-25",
-   "n": 1250,
+   "last_date": "2026-12-02",
+   "n": 1251,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:48Z",
+   "checked_at": "2026-12-04T10:56:30Z",
    "fresh": true
   },
   {
@@ -222,11 +222,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN",
    "status": "live",
    "cadence": "weekly",
-   "last_date": "2026-11-25",
-   "n": 1250,
+   "last_date": "2026-12-02",
+   "n": 1251,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:48Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": true
   },
   {
@@ -234,11 +234,11 @@
    "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
    "status": "live",
    "cadence": "weekly",
-   "last_date": "2026-11-25",
-   "n": 1250,
+   "last_date": "2026-12-02",
+   "n": 1251,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:48Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": true
   },
   {
@@ -250,7 +250,7 @@
    "n": 958,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:49Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": false
   },
   {
@@ -262,7 +262,7 @@
    "n": 814,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:49Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": false
   },
   {
@@ -274,7 +274,7 @@
    "n": 946,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:49Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": false
   },
   {
@@ -286,7 +286,7 @@
    "n": 319,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:49Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": false
   },
   {
@@ -298,7 +298,7 @@
    "n": 319,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:49Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": false
   },
   {
@@ -310,7 +310,7 @@
    "n": 225,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:49Z",
+   "checked_at": "2026-12-04T10:56:31Z",
    "fresh": false
   },
   {
@@ -318,11 +318,11 @@
    "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F",
    "status": "fallback",
    "cadence": "daily",
-   "last_date": "2026-12-03",
-   "n": 5541,
+   "last_date": "2026-12-04",
+   "n": 5542,
    "note": "primary failed (stooq: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name='); GC=F front-month futures close",
    "error": null,
-   "checked_at": "2026-12-03T21:21:50Z",
+   "checked_at": "2026-12-04T10:56:32Z",
    "fresh": true
   },
   {
@@ -331,10 +331,10 @@
    "status": "live",
    "cadence": "daily",
    "last_date": "2026-12-03",
-   "n": 1259,
+   "n": 1258,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-03T21:21:50Z",
+   "checked_at": "2026-12-04T10:56:32Z",
    "fresh": true
   },
   {
@@ -346,7 +346,7 @@
    "n": 16331,
    "note": "xlrd parse, ACMTP10 column",
    "error": null,
-   "checked_at": "2026-12-03T21:21:52Z",
+   "checked_at": "2026-12-04T10:56:33Z",
    "fresh": true
   },
   {
@@ -354,11 +354,11 @@
    "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/ZQM27.CBT",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-03",
-   "n": 139,
+   "last_date": "2026-12-04",
+   "n": 140,
    "note": "contract ZQM27.CBT (2027-06); bp vs EFFR; fallback (DGS2-EFFR) computed in engine when null",
    "error": null,
-   "checked_at": "2026-12-03T21:21:52Z",
+   "checked_at": "2026-12-04T10:56:33Z",
    "fresh": true
   },
   {
@@ -370,7 +370,7 @@
    "n": 310,
    "note": "Bills total_mil_amt / Total Marketable total_mil_amt, %",
    "error": null,
-   "checked_at": "2026-12-03T21:21:53Z",
+   "checked_at": "2026-12-04T10:56:34Z",
    "fresh": true
   },
   {
@@ -382,7 +382,7 @@
    "n": 140,
    "note": "USD bn per month; engine builds trailing-12m ratio",
    "error": null,
-   "checked_at": "2026-12-03T21:21:53Z",
+   "checked_at": "2026-12-04T10:56:34Z",
    "fresh": true
   },
   {
@@ -394,7 +394,7 @@
    "n": 0,
    "note": "no when-issued yield available -> tail proxied by bid-to-cover z-score (see docs)",
    "error": null,
-   "checked_at": "2026-12-03T21:21:57Z",
+   "checked_at": "2026-12-04T10:56:36Z",
    "fresh": true
   },
   {
@@ -404,9 +404,9 @@
    "cadence": "event",
    "last_date": "2026-12-03",
    "n": 129,
-   "note": "probed 27 business days, found 2 new; schedule dates 18",
+   "note": "probed 25 business days, found 0 new; schedule dates 18",
    "error": null,
-   "checked_at": "2026-12-03T21:22:08Z",
+   "checked_at": "2026-12-04T10:56:44Z",
    "fresh": true
   },
   {
@@ -418,7 +418,7 @@
    "n": 60,
    "note": "sum of repo ops accepted per day, USD bn",
    "error": null,
-   "checked_at": "2026-12-03T21:22:09Z",
+   "checked_at": "2026-12-04T10:56:45Z",
    "fresh": true
   },
   {
@@ -430,7 +430,7 @@
    "n": 13,
    "note": "row 'Of Which: Foreign Official', USD bn, month-end dates; mfh.txt is stale (2023-01) so not used",
    "error": null,
-   "checked_at": "2026-12-03T21:22:28Z",
+   "checked_at": "2026-12-04T10:57:01Z",
    "fresh": false
   },
   {
@@ -442,7 +442,7 @@
    "n": 12,
    "note": "context only, not scored",
    "error": null,
-   "checked_at": "2026-12-03T21:22:28Z",
+   "checked_at": "2026-12-04T10:57:01Z",
    "fresh": true
   },
   {
@@ -454,7 +454,7 @@
    "n": null,
    "note": "no keyless endpoint; weight -> 0 under stale rule when empty",
    "error": null,
-   "checked_at": "2026-12-03T21:22:28Z",
+   "checked_at": "2026-12-04T10:57:01Z",
    "fresh": false
   }
  ],
