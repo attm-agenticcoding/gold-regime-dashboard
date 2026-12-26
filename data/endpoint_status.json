@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25T02:12:11Z",
+ "checked_at": "2026-12-26T02:03:35Z",
  "rows": [
   {
    "id": "DFII5",
@@ -10,7 +10,7 @@
    "n": 6254,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:30Z",
+   "checked_at": "2026-12-26T02:03:08Z",
    "fresh": true
   },
   {
@@ -22,7 +22,7 @@
    "n": 6254,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:30Z",
+   "checked_at": "2026-12-26T02:03:08Z",
    "fresh": true
   },
   {
@@ -34,7 +34,7 @@
    "n": 4392,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:08Z",
    "fresh": true
   },
   {
@@ -46,7 +46,7 @@
    "n": 13191,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:08Z",
    "fresh": true
   },
   {
@@ -58,7 +58,7 @@
    "n": 16951,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:08Z",
    "fresh": true
   },
   {
@@ -70,7 +70,7 @@
    "n": 13006,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:08Z",
    "fresh": true
   },
   {
@@ -82,7 +82,7 @@
    "n": 6256,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:08Z",
    "fresh": true
   },
   {
@@ -94,7 +94,7 @@
    "n": 6256,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -106,7 +106,7 @@
    "n": 6908,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -118,7 +118,7 @@
    "n": 1979,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -130,7 +130,7 @@
    "n": 2277,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -142,7 +142,7 @@
    "n": 6230,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -154,7 +154,7 @@
    "n": 5470,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -166,7 +166,7 @@
    "n": 793,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -178,7 +178,7 @@
    "n": 7295,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -190,7 +190,7 @@
    "n": 14600,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:31Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -202,7 +202,7 @@
    "n": 11991,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -214,7 +214,7 @@
    "n": 1253,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -226,7 +226,7 @@
    "n": 1253,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -238,7 +238,7 @@
    "n": 1253,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": true
   },
   {
@@ -250,7 +250,7 @@
    "n": 959,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -262,7 +262,7 @@
    "n": 815,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -274,7 +274,7 @@
    "n": 947,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -286,7 +286,7 @@
    "n": 319,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -298,7 +298,7 @@
    "n": 319,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -310,7 +310,7 @@
    "n": 226,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:32Z",
+   "checked_at": "2026-12-26T02:03:09Z",
    "fresh": false
   },
   {
@@ -322,7 +322,7 @@
    "n": 5556,
    "note": "primary failed (stooq: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name='); GC=F front-month futures close",
    "error": null,
-   "checked_at": "2026-12-25T02:11:33Z",
+   "checked_at": "2026-12-26T02:03:10Z",
    "fresh": true
   },
   {
@@ -331,10 +331,10 @@
    "status": "live",
    "cadence": "daily",
    "last_date": "2026-12-24",
-   "n": 1258,
+   "n": 1257,
    "note": "",
    "error": null,
-   "checked_at": "2026-12-25T02:11:33Z",
+   "checked_at": "2026-12-26T02:03:10Z",
    "fresh": true
   },
   {
@@ -342,11 +342,11 @@
    "endpoint": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-23",
-   "n": 16346,
+   "last_date": "2026-12-24",
+   "n": 16347,
    "note": "xlrd parse, ACMTP10 column",
    "error": null,
-   "checked_at": "2026-12-25T02:11:35Z",
+   "checked_at": "2026-12-26T02:03:11Z",
    "fresh": true
   },
   {
@@ -355,10 +355,10 @@
    "status": "live",
    "cadence": "daily",
    "last_date": "2026-12-24",
-   "n": 140,
+   "n": 139,
    "note": "contract ZQM27.CBT (2027-06); bp vs EFFR; fallback (DGS2-EFFR) computed in engine when null",
    "error": null,
-   "checked_at": "2026-12-25T02:11:35Z",
+   "checked_at": "2026-12-26T02:03:11Z",
    "fresh": true
   },
   {
@@ -370,7 +370,7 @@
    "n": 311,
    "note": "Bills total_mil_amt / Total Marketable total_mil_amt, %",
    "error": null,
-   "checked_at": "2026-12-25T02:11:35Z",
+   "checked_at": "2026-12-26T02:03:12Z",
    "fresh": true
   },
   {
@@ -382,7 +382,7 @@
    "n": 141,
    "note": "USD bn per month; engine builds trailing-12m ratio",
    "error": null,
-   "checked_at": "2026-12-25T02:11:36Z",
+   "checked_at": "2026-12-26T02:03:12Z",
    "fresh": true
   },
   {
@@ -394,7 +394,7 @@
    "n": 0,
    "note": "no when-issued yield available -> tail proxied by bid-to-cover z-score (see docs)",
    "error": null,
-   "checked_at": "2026-12-25T02:11:39Z",
+   "checked_at": "2026-12-26T02:03:12Z",
    "fresh": false
   },
   {
@@ -404,9 +404,9 @@
    "cadence": "event",
    "last_date": "2026-12-22",
    "n": 133,
-   "note": "probed 25 business days, found 0 new; schedule dates 18",
+   "note": "probed 24 business days, found 0 new; schedule dates 18",
    "error": null,
-   "checked_at": "2026-12-25T02:11:50Z",
+   "checked_at": "2026-12-26T02:03:17Z",
    "fresh": true
   },
   {
@@ -418,7 +418,7 @@
    "n": 60,
    "note": "sum of repo ops accepted per day, USD bn",
    "error": null,
-   "checked_at": "2026-12-25T02:11:50Z",
+   "checked_at": "2026-12-26T02:03:17Z",
    "fresh": true
   },
   {
@@ -430,7 +430,7 @@
    "n": 13,
    "note": "row 'Of Which: Foreign Official', USD bn, month-end dates; mfh.txt is stale (2023-01) so not used",
    "error": null,
-   "checked_at": "2026-12-25T02:12:10Z",
+   "checked_at": "2026-12-26T02:03:35Z",
    "fresh": false
   },
   {
@@ -442,7 +442,7 @@
    "n": 17,
    "note": "context only, not scored",
    "error": null,
-   "checked_at": "2026-12-25T02:12:11Z",
+   "checked_at": "2026-12-26T02:03:35Z",
    "fresh": true
   },
   {
@@ -454,7 +454,7 @@
    "n": null,
    "note": "no keyless endpoint; weight -> 0 under stale rule when empty",
    "error": null,
-   "checked_at": "2026-12-25T02:12:11Z",
+   "checked_at": "2026-12-26T02:03:35Z",
    "fresh": false
   }
  ],
