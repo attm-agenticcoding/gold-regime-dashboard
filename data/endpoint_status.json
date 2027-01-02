@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T02:29:36Z",
+ "checked_at": "2027-01-02T02:27:06Z",
  "rows": [
   {
    "id": "DFII5",
@@ -10,7 +10,7 @@
    "n": 6260,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:00Z",
+   "checked_at": "2027-01-02T02:26:36Z",
    "fresh": true
   },
   {
@@ -22,7 +22,7 @@
    "n": 6260,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:00Z",
+   "checked_at": "2027-01-02T02:26:36Z",
    "fresh": true
   },
   {
@@ -34,7 +34,7 @@
    "n": 4398,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:00Z",
+   "checked_at": "2027-01-02T02:26:36Z",
    "fresh": true
   },
   {
@@ -46,7 +46,7 @@
    "n": 13197,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:01Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -58,7 +58,7 @@
    "n": 16957,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:01Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -70,7 +70,7 @@
    "n": 13012,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:01Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -82,7 +82,7 @@
    "n": 6261,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:01Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -94,7 +94,7 @@
    "n": 6261,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:01Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -106,7 +106,7 @@
    "n": 6913,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:01Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -118,7 +118,7 @@
    "n": 1986,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:01Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -130,7 +130,7 @@
    "n": 2282,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -142,7 +142,7 @@
    "n": 6235,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -154,7 +154,7 @@
    "n": 5474,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": false
   },
   {
@@ -166,7 +166,7 @@
    "n": 791,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": true
   },
   {
@@ -178,7 +178,7 @@
    "n": 7299,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": false
   },
   {
@@ -190,7 +190,7 @@
    "n": 14604,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:37Z",
    "fresh": false
   },
   {
@@ -202,7 +202,7 @@
    "n": 11995,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": false
   },
   {
@@ -214,7 +214,7 @@
    "n": 1255,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": true
   },
   {
@@ -226,7 +226,7 @@
    "n": 1255,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:02Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": true
   },
   {
@@ -238,7 +238,7 @@
    "n": 1255,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:03Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": true
   },
   {
@@ -250,7 +250,7 @@
    "n": 959,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:03Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": false
   },
   {
@@ -262,7 +262,7 @@
    "n": 815,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:03Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": false
   },
   {
@@ -274,7 +274,7 @@
    "n": 947,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:03Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": false
   },
   {
@@ -286,7 +286,7 @@
    "n": 319,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:03Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": false
   },
   {
@@ -298,7 +298,7 @@
    "n": 319,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:03Z",
+   "checked_at": "2027-01-02T02:26:38Z",
    "fresh": false
   },
   {
@@ -310,7 +310,7 @@
    "n": 226,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:03Z",
+   "checked_at": "2027-01-02T02:26:39Z",
    "fresh": false
   },
   {
@@ -322,7 +322,7 @@
    "n": 5560,
    "note": "primary failed (stooq: '<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name='); GC=F front-month futures close",
    "error": null,
-   "checked_at": "2027-01-01T02:29:04Z",
+   "checked_at": "2027-01-02T02:26:39Z",
    "fresh": true
   },
   {
@@ -331,10 +331,10 @@
    "status": "live",
    "cadence": "daily",
    "last_date": "2026-12-31",
-   "n": 1258,
+   "n": 1257,
    "note": "",
    "error": null,
-   "checked_at": "2027-01-01T02:29:04Z",
+   "checked_at": "2027-01-02T02:26:39Z",
    "fresh": true
   },
   {
@@ -342,11 +342,11 @@
    "endpoint": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/ACMTermPremium.xls",
    "status": "live",
    "cadence": "daily",
-   "last_date": "2026-12-30",
-   "n": 16350,
+   "last_date": "2026-12-31",
+   "n": 16351,
    "note": "xlrd parse, ACMTP10 column",
    "error": null,
-   "checked_at": "2027-01-01T02:29:06Z",
+   "checked_at": "2027-01-02T02:26:40Z",
    "fresh": true
   },
   {
@@ -355,10 +355,10 @@
    "status": "live",
    "cadence": "daily",
    "last_date": "2026-12-31",
-   "n": 139,
+   "n": 138,
    "note": "contract ZQN27.CBT (2027-07); bp vs EFFR; fallback (DGS2-EFFR) computed in engine when null",
    "error": null,
-   "checked_at": "2027-01-01T02:29:06Z",
+   "checked_at": "2027-01-02T02:26:40Z",
    "fresh": true
   },
   {
@@ -370,7 +370,7 @@
    "n": 311,
    "note": "Bills total_mil_amt / Total Marketable total_mil_amt, %",
    "error": null,
-   "checked_at": "2027-01-01T02:29:07Z",
+   "checked_at": "2027-01-02T02:26:41Z",
    "fresh": true
   },
   {
@@ -382,7 +382,7 @@
    "n": 141,
    "note": "USD bn per month; engine builds trailing-12m ratio",
    "error": null,
-   "checked_at": "2027-01-01T02:29:07Z",
+   "checked_at": "2027-01-02T02:26:41Z",
    "fresh": true
   },
   {
@@ -394,7 +394,7 @@
    "n": 0,
    "note": "no when-issued yield available -> tail proxied by bid-to-cover z-score (see docs)",
    "error": null,
-   "checked_at": "2027-01-01T02:29:09Z",
+   "checked_at": "2027-01-02T02:26:42Z",
    "fresh": false
   },
   {
@@ -406,7 +406,7 @@
    "n": 133,
    "note": "probed 26 business days, found 0 new; schedule dates 18",
    "error": null,
-   "checked_at": "2027-01-01T02:29:18Z",
+   "checked_at": "2027-01-02T02:26:47Z",
    "fresh": true
   },
   {
@@ -418,7 +418,7 @@
    "n": 60,
    "note": "sum of repo ops accepted per day, USD bn",
    "error": null,
-   "checked_at": "2027-01-01T02:29:18Z",
+   "checked_at": "2027-01-02T02:26:48Z",
    "fresh": true
   },
   {
@@ -430,7 +430,7 @@
    "n": 13,
    "note": "row 'Of Which: Foreign Official', USD bn, month-end dates; mfh.txt is stale (2023-01) so not used",
    "error": null,
-   "checked_at": "2027-01-01T02:29:36Z",
+   "checked_at": "2027-01-02T02:27:06Z",
    "fresh": false
   },
   {
@@ -442,7 +442,7 @@
    "n": 18,
    "note": "context only, not scored",
    "error": null,
-   "checked_at": "2027-01-01T02:29:36Z",
+   "checked_at": "2027-01-02T02:27:06Z",
    "fresh": true
   },
   {
@@ -454,7 +454,7 @@
    "n": null,
    "note": "no keyless endpoint; weight -> 0 under stale rule when empty",
    "error": null,
-   "checked_at": "2027-01-01T02:29:36Z",
+   "checked_at": "2027-01-02T02:27:06Z",
    "fresh": false
   }
  ],
